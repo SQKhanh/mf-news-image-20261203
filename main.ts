@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 const MAX_FILE_BYTES = 1048576;
 const MAX_DIMENSION = 1024;
-const EXPECTED_SHA256 = 'bd1a1cf404ad73755d3854aae05250cd57ae637024c09f07912cc8920d0f1661';
+const EXPECTED_SHA256 = 'd489c99c5b913e5a4243a1306b6b42d79a5f99938c489ede5e45cc7ec227c213';
 const PNG_MAGIC = [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a];
 
 interface Dimensions {
